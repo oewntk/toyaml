@@ -20,7 +20,6 @@ class ModelConsumer(
     val fileext: String = "yaml",
     val generated: Boolean = false,
     dumperOptions: DumperOptions = YamlDump.compatDumperOptions,
-    val leaveRedundantRelation: Boolean = false,
     private val verbose: Boolean = false,
 ) : Consumer<Model> {
 
@@ -50,7 +49,6 @@ class ModelConsumer(
             split = split,
             fileext = fileext,
             generated = generated,
-            leaveRedundantRelation = leaveRedundantRelation,
             verbose = verbose,
         )
             .accept(model)
